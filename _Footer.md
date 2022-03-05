@@ -19,8 +19,8 @@ pushしようとしてremote: Permission to oumpy/hp_management.git denied to [y
 
 https://qiita.com/shizuma/items/2b2f873a0034839e47ce　のように　パスワードでの認証からssh認証に切り替えるとうまくいった(abebe9849)
 
-sourcetree というGUIツールで、pushできないとき<br>
-→https://kohimoto.com/labo/study/system/sourcetreeで403エラーがでた時の対処法/　(one23)
+sourcetree というGUIツールで、pushできないとき(one23)<br>
+→https://kohimoto.com/labo/study/system/sourcetreeで403エラーがでた時の対処法/
 
 ## 既存記事の編集
 ```
