@@ -27,7 +27,7 @@ sourcetree というGUIツールで、pushできないとき(one23)<br>
 git branch --contains #現在のbranchを確認
 git checkout master #一旦masterに移動
 git pull origin master　#masterブランチを oumpy/master からプルして master と oumpy/master を一致させる　の作業
-git branch　-b [ブランチ名] #作業用ブランチを作成、移動
+git checkout -b [ブランチ名] #作業用ブランチを作成、移動
 ##このタイミングで~~.mdをいじる
 git add [作業した~~.mdの絶対/相対パス]
 git commit -m "[作業内容を自分以外にもわかるように努めて書く]"
