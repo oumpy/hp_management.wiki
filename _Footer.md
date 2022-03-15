@@ -30,6 +30,7 @@ git pull origin master　#masterブランチを oumpy/master からプルして 
 git checkout -b [ブランチ名] #作業用ブランチを作成、移動
 #git branch -d [ブランチ名] で消去もできる
 ##このタイミングで~~.mdをいじる
+## 編集する前の[ブランチ名]とoumpy/masterが一致していなくても、git addするものさえ衝突がおきなければOK
 git add [作業した~~.mdの絶対/相対パス]
 git commit -m "[作業内容を自分以外にもわかるように努めて書く]"
 git push -u origin [ブランチ名] #＊errorがあれば認証を確認
