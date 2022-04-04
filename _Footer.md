@@ -29,6 +29,7 @@ git checkout master #一旦masterに移動
 git pull origin master　#masterブランチを oumpy/master からプルして master と oumpy/master を一致させる　の作業
 git checkout -b [ブランチ名] #作業用ブランチを作成、移動
 #git branch -d [ブランチ名] で消去もできる
+#git branch -a でブランチの一覧を確認
 ##このタイミングで~~.mdをいじる
 ## 編集する前の[ブランチ名]とoumpy/masterが一致していなくても、git addするものさえ衝突がおきなければOK
 git add [作業した~~.mdの絶対/相対パス]
