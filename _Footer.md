@@ -42,7 +42,7 @@ git push -u origin [ブランチ名] #＊errorがあれば認証を確認
 ## 会員がこれまでにこまった点
 
 - プレビューのURLの後ろがブランチ名に対応していることを知らずに違うブランチのプレビューを見ていた
-- masterにpushできなかった
+- masterにpushできなかった...oumpyのmemberへの招待or github tokenの使用
 
 
 
