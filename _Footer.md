@@ -52,6 +52,8 @@ git push -u origin [ブランチ名] #＊errorがあれば認証を確認
 
 - プレビューのURLの後ろがブランチ名に対応していることを知らずに違うブランチのプレビューを見ていた
 - masterにpushできなかった...oumpyのmemberへの招待or github tokenの使用
+- ipynbだけでは記事が表示できなかった...nbdataも作成
+
 
 
 
