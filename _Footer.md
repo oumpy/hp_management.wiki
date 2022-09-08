@@ -22,6 +22,15 @@ https://qiita.com/shizuma/items/2b2f873a0034839e47ce　のように　パスワ�
 sourcetree というGUIツールで、pushできないとき(one23)<br>
 →https://kohimoto.com/labo/study/system/sourcetreeで403エラーがでた時の対処法/
 
+```
+fatal: 'origin' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+→git remote add origin https://github.com/oumpy/hp_management.git
+
 ## 既存記事の編集
 ```
 git branch --contains #現在のbranchを確認
