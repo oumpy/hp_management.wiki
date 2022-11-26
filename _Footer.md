@@ -17,6 +17,12 @@
 pushしようとしてremote: Permission to oumpy/hp_management.git denied to [yourname]に遭遇したとき<br>
 →個人のレポジトリとかでpushできるか確認。そのとき”git@github.com: Permission denied (publickey).”などでれば認証がうまくいってないかも<br>
 
+
+pushしようとして
+error: src refspec [ブランチ名] does not match any
+error: failed to push some refs to 'https://github.com/oumpy/hp_management.git'
+→→git show-refでブランチの名前が正しいか確認、実はスペースが入ってたりするかも
+
 https://qiita.com/shizuma/items/2b2f873a0034839e47ce　のように　パスワードでの認証からssh認証に切り替えるとうまくいった(abebe9849)
 
 sourcetree というGUIツールで、pushできないとき(one23)<br>
